@@ -1,0 +1,33 @@
+body{
+  background-color: brown;
+}
+table, th, td {
+  border: 1px solid black; border-collapse: collapse
+}
+th, td{
+  background-color: tomato;
+  border: 2px solid black;
+}
+.my-div{
+  background-color: green;
+}
+.mycontainer{
+  /* width: 100px;
+  overflow: auto; */
+  display: inline-flex;
+}
+.mycontainer .div {
+/* width: 33%;
+  float: left; */
+ 
+  width: 33%;
+}
+
+
+my{
+  height: 200px;
+  width: 50%;
+  color: orange;
+}
+  
+

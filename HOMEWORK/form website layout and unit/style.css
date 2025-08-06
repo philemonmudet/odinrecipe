@@ -1,0 +1,73 @@
+input[type=text], select{
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid blue;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: green;
+  color: orange;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover{
+  background-color: violet;
+  
+}
+
+body { 
+  margin: 0;
+
+}
+
+.header {
+  background-color: red;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 60ppx;
+}
+
+p {
+  font-size: 25px;
+  line-height: 50px;
+}
+h2{
+  color: blue;
+}
+
+
+.div-1 {
+float: left;
+padding: 10px;
+border: 3px solid #73ad21;
+
+}
+
+.div-2 {
+  padding: 10px;
+  border: 3px solid #e91b00;
+}
+
+.div-3 {
+  float: left;
+  padding: 10px;
+  border: 3px solid ;
+}
+
+.div-4 {
+  padding: 10px;
+  border: 3px solid red;
+  clear: left;
+}
